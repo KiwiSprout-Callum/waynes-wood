@@ -1,9 +1,9 @@
 ---
-const { content, showWatermark = true } = Astro.props;
+const { content, showWatermark = true,  } = Astro.props;
 import WWatermark from "../assets/w_watermark.astro"
 ---
 <section class="relative" id="about">
-  <div class="page-layout text-body !px-5 md:!px-20 md:!py-32 relative min-h-[813px] body-large">
+  <div class="page-layout text-body !px-0 md:!px-20 md:!py-32 relative min-h-[813px] body-large">
     <p class="md:pr-32 lg:pr-52 relative z-10">
       {content}
     </p>
