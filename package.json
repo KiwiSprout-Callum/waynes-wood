@@ -9,6 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/vercel": "^9.0.2",
     "@fontsource-variable/cormorant": "^5.2.8",
     "@fontsource-variable/cormorant-garamond": "^5.2.6",
     "@fontsource-variable/eb-garamond": "^5.2.7",
