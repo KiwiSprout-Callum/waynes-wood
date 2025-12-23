@@ -1,0 +1,18 @@
+---
+const { title, links } = Astro.props;
+---
+
+
+<div class="flex page-layout flex-col  gap-8 md:flex-row items-center">
+  <div class="flex-1">
+    <a href="/"><h1 class="h2">{title}</h1></a>
+  </div>
+  <div class="flex-none">
+    <ul class="flex gap-8 px-1 body-medium">
+      {links.map(link => (
+        <li><a href={link.href}>{link.text}</a></li>
+      ))}
+    
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,52 @@
+---
+export const faqs = [
+  {
+    question: "What timber is the Classic Macrocarpa Planter made from?",
+    answer:
+      "Each planter is made from solid Macrocarpa hardwood, chosen for its strength, stability, and naturally warm tone. It is well suited to outdoor use and ages gracefully over time."
+  },
+  {
+    question: "Is the planter suitable for outdoor use year-round?",
+    answer:
+      "Yes. Macrocarpa is a durable hardwood that performs well outdoors. The planter is designed to withstand seasonal weathering and develop character as it ages."
+  },
+  {
+    question: "Will the timber change colour over time?",
+    answer:
+      "Yes. Left untreated, Macrocarpa will gradually weather to a soft silver-grey. This is a natural process and does not affect the structural integrity of the planter."
+  },
+  {
+    question: "Do I need to maintain or treat the planter?",
+    answer:
+      "Maintenance is optional. You can apply an exterior oil periodically to retain the original colour, or leave it untreated to allow it to weather naturally."
+  },
+  {
+    question: "How long should the planter last?",
+    answer:
+      "The planter is built to enduring design specifications using solid timber. With normal use, it is intended to last for many years outdoors."
+  }
+];
+---
+
+
+<section class="faq-section">
+  <h2 class="body-large py-8">Frequently Asked Questions</h2>
+
+  <div class="faq-list">
+    {faqs.map((faq) => (
+      <details class="border-b-2 border-parchment py-3 group">
+        <summary class="flex items-center justify-between cursor-pointer list-none font-medium">
+          <span>{faq.question}</span>
+          <span class="ml-4 text-lg leading-none">
+            <span class="group-open:hidden">+</span>
+            <span class="hidden group-open:inline">–</span>
+          </span>
+        </summary>
+
+        <p class="mt-3 opacity-85 max-w-prose">
+          {faq.answer}
+        </p>
+      </details>
+    ))}
+  </div>
+</section>

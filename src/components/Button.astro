@@ -1,0 +1,14 @@
+---
+const { label, href,} = Astro.props;
+
+const styles =`text-parchment bg-macrocarpa px-6 py-2.5 rounded-sm w-fit label`
+---
+{href ? 
+<a href={href} class:list={[styles]}>
+  {label}
+</a>
+:
+<button class:list={[styles]}>
+  {label}
+</button>
+}

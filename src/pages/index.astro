@@ -1,0 +1,14 @@
+---
+import Hero from "../components/Hero.astro";
+import Text from "../components/Text.astro";
+import IWT from "../components/IWT.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const textContent = "Built to last, designed to age beautifully. Each piece is made from Macrocarpa hardwood for its strength and natural tone. What we make are simple, solid timber works to enduring design specifications that hold up year after year."
+---
+
+<BaseLayout>
+  <Hero />
+  <Text content={textContent} />
+  <IWT />
+</BaseLayout>

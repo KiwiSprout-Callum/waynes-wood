@@ -1,0 +1,22 @@
+---
+import { Image } from 'astro:assets';
+import HeroImage from '../assets/hero_image.png';
+import Button from './Button.astro';
+---
+<section class="relative page-layout-no-padding flex items-center justify-center">
+  <Image 
+    src={HeroImage} 
+    width={1440}
+    height={731}
+    alt="Macrocarpa planter on deck with plants growing inside"
+    class="w-full h-auto aspect-square md:aspect-[1440/731] object-cover object-center"
+  />
+  <div class="bg-[#181412E5] flex flex-col p-6 md:p-12 w-fit gap-6 absolute bottom-5  md:bottom-[13vw] md:right-[11vw] rounded-xl">
+    <h2 class="h1">Built to Last</h2>
+    <p class="body-medium">Solid Macrocarpa planters made in the<br> Waikato for strength and longevity.</p>
+    <Button
+      label="Our Planters"
+      href="/products/classic-macrocarpa-planter"
+    />
+  </div>
+</section> 

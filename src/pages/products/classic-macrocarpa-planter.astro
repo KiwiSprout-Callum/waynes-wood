@@ -1,0 +1,79 @@
+---
+import ProductLayout from "../../layouts/ProductLayout.astro";
+import ClassicPlanter from "../../assets/classic_planter.png";
+import MacrocarpaProduct1 from "../../assets/macrocarpa_product_1.png";
+import MacrocarpaProduct2 from "../../assets/macrocarpa_product_2.png";
+import MacrocarpaProduct3 from "../../assets/macrocarpa_product_3.png";
+import MacrocarpaProduct4 from "../../assets/macrocarpa_product_4.png";
+import ProductCarousel from "../../components/ProductCarousel.astro";
+
+import ProductDetails from "../../components/ProductDetails.astro";
+import Text from "../../components/Text.astro";
+const textContent = "Built to last, designed to age beautifully. Each piece is made from Macrocarpa hardwood for its strength and natural tone. What we make are simple, solid timber works to enduring design specifications that hold up year after year."
+ const faqs = [
+  {
+    question: "What timber is the Classic Macrocarpa Planter made from?",
+    answer:
+      "Each planter is made from solid Macrocarpa hardwood, chosen for its strength, stability, and naturally warm tone. It is well suited to outdoor use and ages gracefully over time."
+  },
+  {
+    question: "Is the planter suitable for outdoor use year-round?",
+    answer:
+      "Yes. Macrocarpa is a durable hardwood that performs well outdoors. The planter is designed to withstand seasonal weathering and develop character as it ages."
+  },
+  {
+    question: "Will the timber change colour over time?",
+    answer:
+      "Yes. Left untreated, Macrocarpa will gradually weather to a soft silver-grey. This is a natural process and does not affect the structural integrity of the planter."
+  },
+  {
+    question: "Do I need to maintain or treat the planter?",
+    answer:
+      "Maintenance is optional. You can apply an exterior oil periodically to retain the original colour, or leave it untreated to allow it to weather naturally."
+  },
+  {
+    question: "How long should the planter last?",
+    answer:
+      "The planter is built to enduring design specifications using solid timber. With normal use, it is intended to last for many years outdoors."
+  }
+];
+const images = [
+
+  MacrocarpaProduct1,
+  MacrocarpaProduct2,
+  MacrocarpaProduct3,
+  MacrocarpaProduct4
+];
+
+const product = {
+  title: "Classic Macrocarpa Planter",
+  subtitle: "Crafted from solid Macrocarpa hardwood, this planter is designed for strength, stability, and long-term outdoor performance. The timber’s natural grain and warm colour give each piece a quiet character that improves with age. Built to enduring proportions and straightforward construction, it is intended to sit comfortably in both contemporary and traditional garden settings, developing a natural patina over time rather than wearing out.",
+  images: images,
+  faqs: faqs,
+  price:{
+    current:399.00,
+    previous:499.00
+  }
+}
+
+
+
+---
+<ProductLayout>
+  <div
+    class="grid gap-12
+           grid-cols-1
+           lg:grid-cols-[minmax(0,5fr)_minmax(0,2fr)]">
+    
+    <!-- Sticky column -->
+    <div class="min-w-0 lg:sticky lg:top-5 self-start">
+      <ProductCarousel images={product.images} />
+    </div>
+
+    <div class="min-w-0">
+      <ProductDetails product={product} />
+    </div>
+  </div>
+
+  <Text content={textContent} />
+</ProductLayout>

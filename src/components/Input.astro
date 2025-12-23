@@ -1,0 +1,62 @@
+---
+export interface Props {
+  id: string
+  label: string
+  type?: string
+  as?: "input" | "textarea"
+  rows?: number
+  class?: string
+}
+
+const {
+  id,
+  label,
+  type = "text",
+  as = "input",
+  rows = 4,
+  class: extraClass = "",
+} = Astro.props
+---
+
+<div class={`relative ${extraClass} bg-pale-olive  rounded-xs`}>
+  {as === "textarea" ? (
+    <textarea
+      id={id}
+      rows={rows}
+      placeholder=" "
+      class="peer w-full min-h-[89px]
+             px-3  resize-none
+             bg-transparent
+             border-0 outline-none ring-0
+             focus:outline-none focus:ring-0
+            "
+    />
+  ) : (
+    <input
+      id={id}
+      type={type}
+      placeholder=" "
+      class="peer w-full h-[31px] text-coffee
+             px-3 
+             bg-transparent
+             border-0 outline-none ring-0
+             focus:outline-none focus:ring-0"
+    />
+  )}
+
+  <label
+    for={id}
+    class="absolute left-3 top-[5px] text-sm text-milky-coffee
+           transition-all duration-150
+           peer-focus:-top-4
+           peer-focus:left-0
+           peer-focus:text-xs
+           peer-focus:text-wet-macrocarpa
+           peer-not-placeholder-shown:-top-4
+           peer-not-placeholder-shown:left-0
+           peer-not-placeholder-shown:text-wet-macrocarpa
+           peer-not-placeholder-shown:text-xs"
+  >
+    {label}
+  </label>
+</div>

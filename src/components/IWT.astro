@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import HeroImage from '../assets/hero_image.png';
+import Button from './Button.astro';
+import ClassicPlanter from '../assets/classic_planter.png';
+---
+<section class=" bg-milky-coffee">
+ 
+  <div class=" page-layout !px-5 py-12 md:!py-14 md:!px-22 xl:!px-50 xl:!py-24">
+    <div class="grid  grid-cols-1 md:grid-cols-2 gap-0 rounded-lg overflow-hidden ">
+      <Image 
+      src={ClassicPlanter} 
+      width={511}
+      height={614}
+      alt="Macrocarpa planter on deck close up edge"
+      class="w-full h-full aspect-[511/614] object-cover object-center"
+    /> 
+      <div class="bg-[#181412E5] flex flex-col p-12 w-full gap-6 justify-center">
+        <h2 class="h2">Classic Planter</h2>
+        <p class="body-medium">A solid Macrocarpa planter made to perform outdoors, designed to sit comfortably in both modern and traditional garden settings.</p>
+        <Button
+          label="View Details"
+          href="/products/classic-macrocarpa-planter"
+        />
+      </div>
+     </div>
+  </div>
+</section> 
